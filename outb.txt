@@ -1,0 +1,3 @@
+First num: 1
+Second num: 1
+Числа равны

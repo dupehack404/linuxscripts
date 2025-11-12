@@ -1,0 +1,254 @@
+ОТЧЕТ АУДИТА БЕЗОПАСНОСТИ
+==========================
+Время создания: Ср 12 ноя 2025 03:00:15 +07
+Система: bob
+
+=== 1. АКТИВНЫЕ СЕТЕВЫЕ СОЕДИНЕНИЯ ===
+--- Открытые порты ---
+Active Internet connections (only servers)
+Proto Recv-Q Send-Q Local Address           Foreign Address         State       PID/Program name    
+
+--- Активные соединения ---
+tcp        0      0 10.0.2.15:49576         142.250.184.228:443     ESTABLISHED 549982/firefox-esr  
+tcp        0      0 10.0.2.15:47764         34.107.243.93:443       ESTABLISHED 549982/firefox-esr  
+tcp        0      0 10.0.2.15:56734         34.36.137.203:443       ESTABLISHED 549982/firefox-esr  
+tcp        0      0 10.0.2.15:55138         142.251.30.94:80        ESTABLISHED 549982/firefox-esr  
+udp        0      0 10.0.2.15:68            10.0.2.2:67             ESTABLISHED -                   
+
+--- Необычные сетевые службы ---
+unix  2      [ ACC ]     STREAM     LISTENING     7636     -                    /tmp/.X11-unix/X0
+unix  2      [ ACC ]     STREAM     LISTENING     9172     936/xfce4-session    /tmp/.ICE-unix/936
+unix  2      [ ACC ]     STREAM     LISTENING     9606     -                    /tmp/ssh-YnSR2tXdg979/agent.1078
+unix  2      [ ACC ]     STREAM     LISTENING     15622    -                    /tmp/dbus-lUwzpzGQQG
+unix  2      [ ACC ]     STREAM     LISTENING     7485     -                    /run/dbus/system_bus_socket
+unix  2      [ ACC ]     STREAM     LISTENING     7486     -                    /run/pcscd/pcscd.comm
+unix  2      [ ACC ]     STREAM     LISTENING     6765     -                    /run/user/1000/systemd/private
+unix  2      [ ACC ]     STREAM     LISTENING     7487     -                    /run/ssh-unix-local/socket
+unix  2      [ ACC ]     STREAM     LISTENING     6776     912/dbus-daemon      /run/user/1000/bus
+unix  2      [ ACC ]     STREAM     LISTENING     7489     -                    /run/systemd/io.systemd.Hostname
+unix  2      [ ACC ]     STREAM     LISTENING     6779     -                    /run/user/1000/gnupg/S.dirmngr
+unix  2      [ ACC ]     STREAM     LISTENING     6780     916/gnome-keyring-d  /run/user/1000/keyring/control
+unix  2      [ ACC ]     STREAM     LISTENING     6781     -                    /run/user/1000/gnupg/S.gpg-agent.browser
+unix  2      [ ACC ]     STREAM     LISTENING     6782     -                    /run/user/1000/gnupg/S.gpg-agent.extra
+unix  2      [ ACC ]     STREAM     LISTENING     6783     -                    /run/user/1000/gnupg/S.gpg-agent.ssh
+unix  2      [ ACC ]     STREAM     LISTENING     6785     -                    /run/user/1000/gnupg/S.gpg-agent
+unix  2      [ ACC ]     STREAM     LISTENING     6787     -                    /run/user/1000/gnupg/S.keyboxd
+unix  2      [ ACC ]     STREAM     LISTENING     6788     919/pipewire-pulse   /run/user/1000/pulse/native
+unix  2      [ ACC ]     STREAM     LISTENING     6789     913/pipewire         /run/user/1000/pipewire-0
+unix  2      [ ACC ]     STREAM     LISTENING     6790     913/pipewire         /run/user/1000/pipewire-0-manager
+unix  2      [ ACC ]     STREAM     LISTENING     6791     -                    /run/user/1000/speech-dispatcher/speechd.sock
+unix  2      [ ACC ]     STREAM     LISTENING     6792     -                    /run/user/1000/openssh_agent
+unix  2      [ ACC ]     STREAM     LISTENING     7848     -                    /run/user/1000/gcr/ssh
+unix  2      [ ACC ]     STREAM     LISTENING     7886     916/gnome-keyring-d  /run/user/1000/keyring/pkcs11
+unix  2      [ ACC ]     STREAM     LISTENING     9153     1061/dbus-daemon     /run/user/1000/at-spi/bus_0
+unix  2      [ ACC ]     STREAM     LISTENING     5445     -                    /run/systemd/private
+unix  2      [ ACC ]     STREAM     LISTENING     5446     -                    /run/systemd/userdb/io.systemd.DynamicUser
+unix  2      [ ACC ]     STREAM     LISTENING     5447     -                    /run/systemd/io.systemd.ManagedOOM
+unix  2      [ ACC ]     STREAM     LISTENING     5465     -                    /run/systemd/io.systemd.Credentials
+unix  2      [ ACC ]     STREAM     LISTENING     5468     -                    /run/systemd/journal/stdout
+unix  2      [ ACC ]     SEQPACKET  LISTENING     5469     -                    /run/udev/control
+unix  2      [ ACC ]     STREAM     LISTENING     559      -                    /run/systemd/journal/io.systemd.journal
+unix  2      [ ACC ]     STREAM     LISTENING     8503     -                    /run/systemd/io.systemd.sysext
+unix  2      [ ACC ]     STREAM     LISTENING     7635     -                    @/tmp/.X11-unix/X0
+unix  2      [ ACC ]     STREAM     LISTENING     9171     936/xfce4-session    @/tmp/.ICE-unix/936
+
+=== 2. ПОДОЗРИТЕЛЬНЫЕ ПРОЦЕССЫ ===
+--- Процессы с сетевыми соединениями ---
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+    PID USER     COMMAND
+ 549982 bob      /usr/lib/firefox-esr/firefox-esr
+
+--- Скрытые процессы ---
+root 2 0.0 0.0 0 0 ? S ноя11 0:00 [kthreadd]
+root 3 0.0 0.0 0 0 ? S ноя11 0:00 [pool_workqueue_release]
+root 4 0.0 0.0 0 0 ? I< ноя11 0:00 [kworker/R-kvfree_rcu_reclaim]
+root 5 0.0 0.0 0 0 ? I< ноя11 0:00 [kworker/R-rcu_gp]
+root 6 0.0 0.0 0 0 ? I< ноя11 0:00 [kworker/R-sync_wq]
+root 7 0.0 0.0 0 0 ? I< ноя11 0:00 [kworker/R-slub_flushwq]
+root 8 0.0 0.0 0 0 ? I< ноя11 0:00 [kworker/R-netns]
+root 11 0.0 0.0 0 0 ? I< ноя11 0:00 [kworker/0:0H-events_highpri]
+root 13 0.0 0.0 0 0 ? I< ноя11 0:00 [kworker/R-mm_percpu_wq]
+root 14 0.0 0.0 0 0 ? I ноя11 0:00 [rcu_tasks_kthread]
+
+=== 3. ПОЛЬЗОВАТЕЛИ И ДОСТУПЫ ===
+--- Текущие пользователи ---
+           загрузка системы 2025-11-11 05:53
+bob      ? seat0        2025-11-11 05:53   ?           879 (:0)
+
+--- Последние логины ---
+Команда 'last' не установлена
+
+--- Неудачные попытки входа ---
+Команда 'lastb' не установлена
+
+--- Пользователи с привилегиями sudo ---
+bob
+
+--- Новые пользователи ---
+/home
+/home/bob
+
+=== 4. АВТОЗАГРУЗКА И СЛУЖБЫ ===
+--- Автозагрузка systemd ---
+UNIT FILE                          STATE   PRESET
+accounts-daemon.service            enabled enabled
+console-setup.service              enabled enabled
+cron.service                       enabled enabled
+getty@.service                     enabled enabled
+haveged.service                    enabled enabled
+keyboard-setup.service             enabled enabled
+lightdm.service                    enabled disabled
+ModemManager.service               enabled enabled
+networking.service                 enabled enabled
+NetworkManager-dispatcher.service  enabled disabled
+NetworkManager-wait-online.service enabled disabled
+NetworkManager.service             enabled enabled
+regenerate-ssh-host-keys.service   enabled enabled
+smartmontools.service              enabled enabled
+systemd-pstore.service             enabled enabled
+systemd-timesyncd.service          enabled enabled
+virtualbox-guest-utils.service     enabled enabled
+pcscd.socket                       enabled enabled
+nfs-client.target                  enabled enabled
+remote-fs.target                   enabled enabled
+stunnel.target                     enabled enabled
+apt-daily-upgrade.timer            enabled disabled
+apt-daily.timer                    enabled disabled
+dpkg-db-backup.timer               enabled enabled
+e2scrub_all.timer                  enabled enabled
+fstrim.timer                       enabled enabled
+logrotate.timer                    enabled enabled
+man-db.timer                       enabled enabled
+phpsessionclean.timer              enabled enabled
+plocate-updatedb.timer             enabled enabled
+sysstat-collect.timer              enabled enabled
+sysstat-rotate.timer               enabled enabled
+sysstat-summary.timer              enabled enabled
+
+33 unit files listed.
+
+--- Службы с сетевыми портами ---
+
+--- Cron задачи ---
+-rwxr-xr-x 1 root root  539 июл 17 22:59 /etc/cron.daily/apache2
+-rwxr-xr-x 1 root root 1478 авг 18 08:33 /etc/cron.daily/apt-compat
+-rwxr-xr-x 1 root root  123 июл 17 22:28 /etc/cron.daily/dpkg
+-rwxr-xr-x 1 root root  377 июл 14  2024 /etc/cron.daily/logrotate
+-rwxr-xr-x 1 root root 1395 мая  2  2025 /etc/cron.daily/man-db
+-rwxr-xr-x 1 root root  652 дек  7  2020 /etc/cron.daily/plocate
+-rwxr-xr-x 1 root root  526 янв 16  2024 /etc/cron.daily/sysstat
+-rw-r--r-- 1 root root  188 июл 31 02:39 /etc/cron.d/e2scrub_all
+-rw-r--r-- 1 root root  607 июн  3 11:23 /etc/cron.d/john
+-rw-r--r-- 1 root root  712 дек  4  2024 /etc/cron.d/php
+-rw-r--r-- 1 root root  400 янв 16  2024 /etc/cron.d/sysstat
+-rwxr-xr-x 1 root root 1055 мая  2  2025 /etc/cron.weekly/man-db
+
+=== 5. ФАЙЛЫ БЕЗОПАСНОСТИ ===
+--- SUID файлы (опасные) ---
+/usr/bin/rsh-redone-rsh
+/usr/bin/chsh
+/usr/bin/rsh-redone-rlogin
+/usr/lib/openssh/ssh-keysign
+
+--- Файлы с небезопасными правами ---
+/tmp/.dotnet/shm/session1682/PSReadLineHistoryFile_980339262
+
+--- Недавно измененные исполняемые файлы ---
+
+=== 6. СИСТЕМНЫЕ ЛОГИ (ОШИБКИ И ПРЕДУПРЕЖДЕНИЯ) ===
+--- Критические ошибки за последние 24 часа ---
+ноя 11 05:53:04 bob kernel: vmwgfx 0000:00:02.0: [drm] *ERROR* vmwgfx seems to be running on an unsupported hypervisor.
+ноя 11 05:53:04 bob kernel: vmwgfx 0000:00:02.0: [drm] *ERROR* This configuration is likely broken.
+ноя 11 05:53:04 bob kernel: vmwgfx 0000:00:02.0: [drm] *ERROR* Please switch to a supported graphics device to avoid problems.
+ноя 11 05:53:04 bob (sd-exec-[394]: /usr/lib/systemd/system-generators/systemd-sslh-generator terminated by signal SEGV.
+ноя 11 05:53:14 bob lightdm[879]: gkr-pam: unable to locate daemon control file
+ноя 11 05:53:14 bob lightdm[776]: pam_systemd(lightdm-greeter:session): Failed to release session: Transport endpoint is not connected
+ноя 11 05:53:17 bob obexd[1372]: Unable to acquire registry: Error calling StartServiceByName for org.gnome.evolution.dataserver.Sources5: Unit evolution-source-registry.service not found.
+ноя 11 05:53:17 bob obexd[1372]: Unable to acquire registry: Error calling StartServiceByName for org.gnome.evolution.dataserver.Sources5: Unit evolution-source-registry.service not found.
+ноя 11 12:16:49 bob xfce4-screensaver-dialog[189429]: pam_unix(xfce4-screensaver:auth): conversation failed
+ноя 11 12:16:49 bob xfce4-screensaver-dialog[189429]: pam_unix(xfce4-screensaver:auth): auth could not identify password for [bob]
+ноя 12 02:08:00 bob xfce4-screensaver-dialog[593250]: pam_unix(xfce4-screensaver:auth): conversation failed
+ноя 12 02:08:00 bob xfce4-screensaver-dialog[593250]: pam_unix(xfce4-screensaver:auth): auth could not identify password for [bob]
+
+--- Подозрительная активность SSH ---
+Файлы логов аутентификации не найдены
+
+=== 7. СЕТЕВАЯ БЕЗОПАСНОСТЬ ===
+--- Firewall статус ---
+
+--- ARP таблица ---
+? (10.0.2.2) at 52:55:0a:00:02:02 [ether] on eth0
+
+--- DNS запросы (активные) ---
+
+=== 8. АНТИВИРУСНАЯ ЗАЩИТА ===
+--- Антивирусные службы ---
+
+--- Процессы безопасности ---
+
+=== 9. ВЕБ-БРАУЗЕРЫ И ПРИЛОЖЕНИЯ ===
+--- Активные браузерные процессы ---
+bob       549982  1.5  6.0 11877492 489720 ?     Sl   00:43   2:03 /usr/lib/firefox-esr/firefox-esr
+bob       550055  0.0  0.5 214176 43784 ?        Sl   00:43   0:00 /usr/lib/firefox-esr/firefox-esr -contentproc -parentBuildID 20250811113756 -prefsLen 23885 -prefMapSize 248484 -appDir /usr/lib/firefox-esr/browser {3892e395-c5b4-40ae-be05-2769b714dc84} 549982 true socket
+bob       550079  0.0  1.5 2470528 129728 ?      Sl   00:43   0:03 /usr/lib/firefox-esr/firefox-esr -contentproc -childID 1 -isForBrowser -prefsLen 24071 -prefMapSize 248484 -jsInitLen 234912 -parentBuildID 20250811113756 -greomni /usr/lib/firefox-esr/omni.ja -appomni /usr/lib/firefox-esr/browser/omni.ja -appDir /usr/lib/firefox-esr/browser {bda3b40c-3b52-4964-bc14-60d0722b1abc} 549982 true tab
+bob       550150  0.0  1.1 2436332 94952 ?       Sl   00:43   0:01 /usr/lib/firefox-esr/firefox-esr -contentproc -childID 3 -isForBrowser -prefsLen 29575 -prefMapSize 248484 -jsInitLen 234912 -parentBuildID 20250811113756 -greomni /usr/lib/firefox-esr/omni.ja -appomni /usr/lib/firefox-esr/browser/omni.ja -appDir /usr/lib/firefox-esr/browser {5cb44557-b397-470c-9a06-91afa9b2c7cf} 549982 true tab
+bob       550192  0.0  0.5 211384 41900 ?        Sl   00:43   0:00 /usr/lib/firefox-esr/firefox-esr -contentproc -parentBuildID 20250811113756 -sandboxingKind 0 -prefsLen 29629 -prefMapSize 248484 -appDir /usr/lib/firefox-esr/browser {a171fafe-ce89-42bb-ac40-99a02e16f785} 549982 true utility
+bob       550451  0.6  2.2 2642836 186012 ?      Sl   00:43   0:50 /usr/lib/firefox-esr/firefox-esr -contentproc -childID 7 -isForBrowser -prefsLen 27976 -prefMapSize 248484 -jsInitLen 234912 -parentBuildID 20250811113756 -greomni /usr/lib/firefox-esr/omni.ja -appomni /usr/lib/firefox-esr/browser/omni.ja -appDir /usr/lib/firefox-esr/browser {9b2d0894-cfc4-4d9c-9020-20715d1b5ece} 549982 true tab
+bob       550563  0.3  2.1 2534608 174936 ?      Sl   00:43   0:30 /usr/lib/firefox-esr/firefox-esr -contentproc -childID 8 -isForBrowser -prefsLen 27976 -prefMapSize 248484 -jsInitLen 234912 -parentBuildID 20250811113756 -greomni /usr/lib/firefox-esr/omni.ja -appomni /usr/lib/firefox-esr/browser/omni.ja -appDir /usr/lib/firefox-esr/browser {e1b495b6-412b-4c1e-83fc-23c643a95786} 549982 true tab
+bob       550566  0.0  0.9 2402652 74232 ?       Sl   00:43   0:01 /usr/lib/firefox-esr/firefox-esr -contentproc -childID 9 -isForBrowser -prefsLen 27976 -prefMapSize 248484 -jsInitLen 234912 -parentBuildID 20250811113756 -greomni /usr/lib/firefox-esr/omni.ja -appomni /usr/lib/firefox-esr/browser/omni.ja -appDir /usr/lib/firefox-esr/browser {6f7156fd-e424-4fdf-9007-a971748a3ed6} 549982 true tab
+bob       550696  0.0  0.9 2402668 74360 ?       Sl   00:43   0:01 /usr/lib/firefox-esr/firefox-esr -contentproc -childID 10 -isForBrowser -prefsLen 28758 -prefMapSize 248484 -jsInitLen 234912 -parentBuildID 20250811113756 -greomni /usr/lib/firefox-esr/omni.ja -appomni /usr/lib/firefox-esr/browser/omni.ja -appDir /usr/lib/firefox-esr/browser {e6ac3a4a-627f-4d7f-a5cb-2dd7d1874290} 549982 true tab
+bob       598186  0.0  0.9 2403232 74024 ?       Sl   02:16   0:00 /usr/lib/firefox-esr/firefox-esr -contentproc -childID 11 -isForBrowser -prefsLen 31506 -prefMapSize 248484 -jsInitLen 234912 -parentBuildID 20250811113756 -greomni /usr/lib/firefox-esr/omni.ja -appomni /usr/lib/firefox-esr/browser/omni.ja -appDir /usr/lib/firefox-esr/browser {bfd7ffd0-a94d-4958-a91c-a32440aad6ce} 549982 true tab
+
+--- Сетевые соединения браузеров ---
+tcp        0      0 10.0.2.15:49576         142.250.184.228:443     ESTABLISHED 549982/firefox-esr  
+tcp        0      0 10.0.2.15:47764         34.107.243.93:443       ESTABLISHED 549982/firefox-esr  
+tcp        0      0 10.0.2.15:56734         34.36.137.203:443       ESTABLISHED 549982/firefox-esr  
+tcp        0      0 10.0.2.15:55138         142.251.30.94:80        ESTABLISHED 549982/firefox-esr  
+unix  3      [ ]         SEQPACKET  CONNECTED     1062248  550079/firefox-esr   
+unix  3      [ ]         SEQPACKET  CONNECTED     1062235  549982/firefox-esr   
+unix  3      [ ]         STREAM     CONNECTED     1150983  550451/firefox-esr   
+unix  3      [ ]         STREAM     CONNECTED     1151277  550696/firefox-esr   
+unix  3      [ ]         STREAM     CONNECTED     1150982  549982/firefox-esr   
+unix  3      [ ]         SEQPACKET  CONNECTED     1313425  598186/firefox-esr   
+
+=== 10. БЫСТРЫЕ ИНДИКАТОРЫ КОМПРОМЕТАЦИИ ===
+--- Необычные родительские процессы ---
+
+--- Скрытые файлы и директории ---
+/home/bob/.vboxclient-clipboard-tty7-service.pid
+/home/bob/.vboxclient-display-svga-x11-tty7-control.pid
+/home/bob/.dmrc
+/home/bob/.mozilla/firefox/a7u8vtpi.default-esr/.parentlock
+/home/bob/.mozilla/firefox/a7u8vtpi.default-esr/storage/permanent/chrome/.metadata-v2
+/home/bob/.mozilla/firefox/a7u8vtpi.default-esr/storage/default/https+++www.deepseek.com/.metadata-v2
+/home/bob/.mozilla/firefox/a7u8vtpi.default-esr/storage/default/https+++chat.deepseek.com/.metadata-v2
+/home/bob/.mozilla/firefox/a7u8vtpi.default-esr/storage/default/https+++www.google.com/.metadata-v2
+/home/bob/.vboxclient-hostversion-tty7-control.pid
+/home/bob/.face
+
+--- Файлы с двойными расширениями ---
+/home/bob/.vboxclient-clipboard-tty7-service.pid
+/home/bob/.vboxclient-display-svga-x11-tty7-control.pid
+/home/bob/.mozilla/firefox/a7u8vtpi.default-esr/settings/data.safe.bin
+/home/bob/.mozilla/firefox/a7u8vtpi.default-esr/search.json.mozlz4
+/home/bob/.mozilla/firefox/a7u8vtpi.default-esr/datareporting/glean/db/data.safe.bin
+/home/bob/.mozilla/firefox/a7u8vtpi.default-esr/addonStartup.json.lz4
+/home/bob/.mozilla/firefox/a7u8vtpi.default-esr/crashes/store.json.mozlz4
+/home/bob/.vboxclient-hostversion-tty7-control.pid
+/home/bob/.bashrc.original
+/home/bob/.vboxclient-seamless-tty7-service.pid
+
+=== РЕКОМЕНДАЦИИ ПО БЕЗОПАСНОСТИ ===
+1. Проверить незнакомые сетевые соединения
+2. Исследовать подозрительные процессы
+3. Проверить автозагрузку на неизвестные службы
+4. Убедиться в отсутствии неавторизованных пользователей
+5. Проверить SUID файлы на уязвимости
+6. Мониторить логи на предмет атак
+
+КРИТИЧЕСКИЕ ИНДИКАТОРЫ:
+- Неизвестные процессы с сетевыми соединениями
+- Неавторизованные пользователи в системе
+- Необычные службы в автозагрузке
+- SUID файлы с интерпретаторами
+- Множественные неудачные попытки входа
